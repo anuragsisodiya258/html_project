@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Hub</title>
+
+    
+</head>
+<body>
+
+    <h1>Contact Hub</h1>
+
+    <form action="https://httpbin.org/get" method="GET">
+        <fieldset>
+            <legend>Reach Out</legend>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com">
+
+            <label for="topic">Topic:</label>
+            <select id="topic" name="topic">
+                <option value="Hiring">Hiring</option>
+                <option value="Collaboration">Collaboration</option>
+                <option value="General">General</option>
+            </select>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
